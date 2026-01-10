@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de Confidentialité - FitCoatch</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .container {
+            max-width: 900px;
+            width: 100%;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        .header p {
+            font-size: 16px;
+            opacity: 0.95;
+        }
+        
+        .content {
+            padding: 40px;
+            max-height: 60vh;
+            overflow-y: auto;
+        }
+        
+        .content h2 {
+            color: #667eea;
+            font-size: 20px;
+            margin: 30px 0 15px 0;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        
+        .content h2:first-child {
+            margin-top: 0;
+        }
+        
+        .content h3 {
+            color: #764ba2;
+            font-size: 16px;
+            margin: 20px 0 10px 0;
+        }
+        
+        .content p, .content li {
+            color: #333;
+            line-height: 1.8;
+            margin-bottom: 12px;
+            font-size: 14px;
+        }
+        
+        .content ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        .content li {
+            margin-bottom: 8px;
+        }
+        
+        .button-container {
+            padding: 30px 40px;
+            background: #f8f9fa;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+        
+        .download-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+        }
+        
+        .download-btn:active {
+            transform: translateY(0);
+        }
+        
+        .download-btn svg {
+            width: 20px;
+            height: 20px;
+        }
+        
+        .status {
+            text-align: center;
+            padding: 15px;
+            color: #667eea;
+            font-weight: 600;
+        }
+        
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>POLITIQUE DE CONFIDENTIALITÉ</h1>
+            <p>FitCoatch</p>
+        </div>
+        
+        <div class="content" id="policyContent">
+            <p><strong>Dernière mise à jour : 9 novembre 2025</strong></p>
+            <p>Cette politique de confidentialité décrit comment notre application de fitness collecte, utilise et protège vos informations personnelles.</p>
+            
+            <h2>1. INFORMATIONS QUE NOUS COLLECTONS</h2>
+            <h3>1.1 Informations fournies par l'utilisateur</h3>
+            <ul>
+                <li>Profil utilisateur : Âge, niveau de fitness, objectifs (perte de poids, tonification, endurance)</li>
+                <li>Données d'entraînement : Historique des workouts complétés, vidéos favorites, progression</li>
+                <li>Préférences : Paramètres de notifications, préférences d'entraînement</li>
+            </ul>
+            
+            <h3>1.2 Données collectées via des services tiers</h3>
+            <p>Notre application utilise :</p>
+            <ul>
+                <li>Firebase : Authentification, base de données, analytics</li>
+                <li>Services d'hébergement : Stockage des vidéos et données utilisateur</li>
+            </ul>
+            
+            <h2>2. COMMENT NOUS UTILISONS VOS INFORMATIONS</h2>
+            <p>Nous utilisons vos données pour :</p>
+            <ul>
+                <li>Créer et ajuster votre plan d'entraînement personnalisé via l'IA</li>
+                <li>Suivre votre progression et adapter les recommandations</li>
+                <li>Envoyer des notifications et rappels d'entraînement</li>
+                <li>Améliorer l'expérience utilisateur et les fonctionnalités de l'application</li>
+                <li>Assurer la sécurité et le bon fonctionnement de l'application</li>
+                <li>Analyser l'utilisation pour améliorer nos services</li>
+            </ul>
+            
+            <h2>3. INTELLIGENCE ARTIFICIELLE (IA)</h2>
+            <p>Notre application utilise l'IA pour :</p>
+            <ul>
+                <li>Créer des plans d'entraînement personnalisés basés sur votre profil</li>
+                <li>Ajuster automatiquement votre plan selon vos performances</li>
+                <li>Analyser votre progression et proposer des recommandations</li>
+            </ul>
+            <p>Les données utilisées par l'IA : Âge, niveau, objectifs, historique d'entraînement, fréquence, taux de réussite.</p>
+            <p>Ces données restent privées et ne sont pas partagées avec des tiers à des fins commerciales.</p>
+            
+            <h2>4. PUBLICITÉS</h2>
+            <p>Notre application utilise des publicités pour financer le service gratuit.</p>
+            <p>Services publicitaires tiers peuvent collecter certaines informations via leurs propres systèmes pour afficher des annonces.</p>
+            <p><strong>Important :</strong> Nous n'accédons pas directement aux informations de votre appareil. Ces données sont collectées uniquement par les services publicitaires tiers.</p>
+            <p>Services publicitaires utilisés :</p>
+            <ul>
+                <li>Google AdMob (Politique de confidentialité)</li>
+            </ul>
+            <p>Désactiver les annonces personnalisées :</p>
+            <ul>
+                <li>Android : Paramètres → Google → Annonces → Désactiver la personnalisation des annonces</li>
+                <li>iOS : Réglages → Confidentialité → Publicité → Limiter le suivi publicitaire</li>
+            </ul>
+            
+            <h2>5. PARTAGE DES DONNÉES</h2>
+            <p><strong>Nous NE vendons PAS vos données personnelles.</strong></p>
+            <p>Nous partageons vos informations uniquement dans les cas suivants :</p>
+            <h3>Services tiers nécessaires au fonctionnement :</h3>
+            <ul>
+                <li>Firebase (Google) : Hébergement, authentification, base de données</li>
+                <li>Services d'hébergement vidéo : Stockage et diffusion du contenu</li>
+                <li>Services d'analyse : Amélioration de l'application (données anonymisées)</li>
+            </ul>
+            <h3>Obligations légales :</h3>
+            <ul>
+                <li>Si requis par la loi ou pour protéger nos droits légaux</li>
+            </ul>
+            
+            <h2>6. SÉCURITÉ DES DONNÉES</h2>
+            <p>Nous mettons en œuvre des mesures de sécurité pour protéger vos informations :</p>
+            <ul>
+                <li>Connexions sécurisées (HTTPS/SSL)</li>
+                <li>Chiffrement des données sensibles</li>
+                <li>Accès restreint aux données personnelles</li>
+                <li>Sauvegardes régulières</li>
+            </ul>
+            <p>Cependant, aucune transmission sur Internet n'est 100% sécurisée.</p>
+            
+            <h2>7. CONSERVATION DES DONNÉES</h2>
+            <p>Nous conservons vos données :</p>
+            <ul>
+                <li>Pendant la durée d'utilisation de votre compte</li>
+                <li>90 jours après suppression du compte (pour raisons techniques)</li>
+                <li>Les données analytiques anonymisées peuvent être conservées indéfiniment</li>
+            </ul>
+            
+            <h2>8. VOS DROITS</h2>
+            <p>Vous avez le droit de :</p>
+            <ul>
+                <li>Accéder à vos données personnelles</li>
+                <li>Corriger vos informations</li>
+            </ul>
+            <p>Pour exercer ces droits, contactez-nous à : ayoubyoussef20048@gmail.com</p>
+            
+            <h2>9. DONNÉES DES MINEURS</h2>
+            <p>Notre application n'est pas destinée aux enfants de moins de 13 ans.</p>
+            <p>Si nous découvrons qu'un enfant de moins de 13 ans nous a fourni des données personnelles, nous les supprimerons immédiatement.</p>
+            <p>Si vous êtes parent et découvrez que votre enfant nous a fourni des informations, contactez-nous.</p>
+            
+            <h2>10. NOTIFICATIONS</h2>
+            <p>Nous envoyons des notifications pour :</p>
+            <ul>
+                <li>Rappels d'entraînement programmés</li>
+                <li>Encouragements et motivation</li>
+                <li>Mises à jour importantes de l'application</li>
+            </ul>
+            <p>Vous pouvez désactiver les notifications dans les paramètres de votre appareil à tout moment.</p>
+            
+            <h2>11. TECHNOLOGIES UTILISÉES</h2>
+            <p>Nous utilisons uniquement :</p>
+            <ul>
+                <li>Authentification utilisateur : Pour sécuriser votre compte</li>
+                <li>Base de données : Pour stocker vos données d'entraînement</li>
+            </ul>
+            <p>Nous n'utilisons pas de cookies ou de technologies de suivi dans l'application.</p>
+            
+            <h2>12. MODIFICATIONS DE CETTE POLITIQUE</h2>
+            <p>Nous pouvons mettre à jour cette politique de confidentialité.</p>
+            <p>Les modifications seront publiées sur cette page avec une nouvelle date de "Dernière mise à jour".</p>
+            <p>Nous vous informerons des changements importants via :</p>
+            <ul>
+                <li>Notification dans l'application</li>
+                <li>Email (si fourni)</li>
+            </ul>
+            
+            <h2>13. TRANSFERTS INTERNATIONAUX</h2>
+            <p>Vos données peuvent être transférées et stockées sur des serveurs situés :</p>
+            <ul>
+                <li>Dans l'Union Européenne</li>
+                <li>Aux États-Unis (via Firebase/Google Cloud)</li>
+            </ul>
+            <p>Ces transferts respectent les réglementations en vigueur (RGPD, etc.).</p>
+            
+            <h2>14. BASE LÉGALE DU TRAITEMENT (RGPD)</h2>
+            <p>Si vous êtes dans l'UE, nous traitons vos données sur les bases suivantes :</p>
+            <ul>
+                <li>Consentement : Pour les notifications et publicités personnalisées</li>
+                <li>Exécution du contrat : Pour fournir nos services</li>
+                <li>Intérêt légitime : Pour améliorer l'application et assurer la sécurité</li>
+            </ul>
+            
+            <h2>15. CONTACT</h2>
+            <p>Pour toute question concernant cette politique de confidentialité :</p>
+            <ul>
+                <li><strong>Email :</strong> ayoubyoussef20048@gmail.com</li>
+                <li><strong>Nom de l'application :</strong> FitCoatch</li>
+                <li><strong>Développeur :</strong> Ayoub ZAMANI</li>
+            </ul>
+            
+            <h2>16. SERVICES TIERS - LIENS COMPLETS</h2>
+            <ul>
+                <li>Firebase : https://firebase.google.com/support/privacy</li>
+                <li>Google Privacy Policy : https://policies.google.com/privacy</li>
+                <li>Google AdMob : https://support.google.com/admob/answer/6128543</li>
+                <li>Expo : https://expo.dev/privacy</li>
+            </ul>
+            
+            <p style="margin-top: 30px;"><strong>En utilisant notre application, vous acceptez cette politique de confidentialité.</strong></p>
+            <p><strong>Cette politique est effective à partir du 9 novembre 2025.</strong></p>
+        </div>
+        
+        <div class="button-container">
+            <button class="download-btn" onclick="generatePDF()">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                </svg>
+                Télécharger PDF
+            </button>
+        </div>
+        <div class="status" id="status"></div>
+    </div>
+
+    <script>
+        function generatePDF() {
+            const { jsPDF } = window.jspdf;
+            const doc = new jsPDF();
+            
+            const status = document.getElementById('status');
+            status.textContent = 'Génération du PDF en cours...';
+            
+            setTimeout(() => {
+                const pageWidth = doc.internal.pageSize.getWidth();
+                const pageHeight = doc.internal.pageSize.getHeight();
+                const margin = 20;
+                const maxWidth = pageWidth - 2 * margin;
+                let y = margin;
+                
+                // Titre
+                doc.setFontSize(18);
+                doc.setFont(undefined, 'bold');
+                doc.text('POLITIQUE DE CONFIDENTIALITÉ', pageWidth / 2, y, { align: 'center' });
+                y += 10;
+                doc.setFontSize(14);
+                doc.text('FitCoatch', pageWidth / 2, y, { align: 'center' });
+                y += 15;
+                
+                doc.setFontSize(10);
+                doc.setFont(undefined, 'normal');
+                doc.text('Dernière mise à jour : 9 novembre 2025', margin, y);
+                y += 10;
+                
+                const addText = (text, fontSize = 10, isBold = false) => {
+                    doc.setFontSize(fontSize);
+                    doc.setFont(undefined, isBold ? 'bold' : 'normal');
+                    const lines = doc.splitTextToSize(text, maxWidth);
+                    
+                    lines.forEach(line => {
+                        if (y > pageHeight - margin) {
+                            doc.addPage();
+                            y = margin;
+                        }
+                        doc.text(line, margin, y);
+                        y += fontSize * 0.5;
+                    });
+                    y += 3;
+                };
+                
+                addText('Cette politique de confidentialité décrit comment notre application de fitness collecte, utilise et protège vos informations personnelles.');
+                y += 5;
+                
+                addText('1. INFORMATIONS QUE NOUS COLLECTONS', 12, true);
+                addText('1.1 Informations fournies par l\'utilisateur', 11, true);
+                addText('• Profil utilisateur : Âge, niveau de fitness, objectifs (perte de poids, tonification, endurance)');
+                addText('• Données d\'entraînement : Historique des workouts complétés, vidéos favorites, progression');
+                addText('• Préférences : Paramètres de notifications, préférences d\'entraînement');
+                y += 3;
+                
+                addText('1.2 Données collectées via des services tiers', 11, true);
+                addText('Notre application utilise :');
+                addText('• Firebase : Authentification, base de données, analytics');
+                addText('• Services d\'hébergement : Stockage des vidéos et données utilisateur');
+                y += 5;
+                
+                addText('2. COMMENT NOUS UTILISONS VOS INFORMATIONS', 12, true);
+                addText('Nous utilisons vos données pour :');
+                addText('• Créer et ajuster votre plan d\'entraînement personnalisé via l\'IA');
+                addText('• Suivre votre progression et adapter les recommandations');
+                addText('• Envoyer des notifications et rappels d\'entraînement');
+                addText('• Améliorer l\'expérience utilisateur et les fonctionnalités de l\'application');
+                addText('• Assurer la sécurité et le bon fonctionnement de l\'application');
+                addText('• Analyser l\'utilisation pour améliorer nos services');
+                y += 5;
+                
+                addText('3. INTELLIGENCE ARTIFICIELLE (IA)', 12, true);
+                addText('Notre application utilise l\'IA pour :');
+                addText('• Créer des plans d\'entraînement personnalisés basés sur votre profil');
+                addText('• Ajuster automatiquement votre plan selon vos performances');
+                addText('• Analyser votre progression et proposer des recommandations');
+                addText('Les données utilisées par l\'IA : Âge, niveau, objectifs, historique d\'entraînement, fréquence, taux de réussite.');
+                addText('Ces données restent privées et ne sont pas partagées avec des tiers à des fins commerciales.');
+                y += 5;
+                
+                addText('4. PUBLICITÉS', 12, true);
+                addText('Notre application utilise des publicités pour financer le service gratuit.');
+                addText('Services publicitaires tiers peuvent collecter certaines informations via leurs propres systèmes pour afficher des annonces.');
+                addText('Important : Nous n\'accédons pas directement aux informations de votre appareil. Ces données sont collectées uniquement par les services publicitaires tiers.');
+                addText('Services publicitaires utilisés :');
+                addText('• Google AdMob (Politique de confidentialité)');
+                addText('Désactiver les annonces personnalisées :');
+                addText('• Android : Paramètres → Google → Annonces → Désactiver la personnalisation des annonces');
+                addText('• iOS : Réglages → Confidentialité → Publicité → Limiter le suivi publicitaire');
+                y += 5;
+                
+                addText('5. PARTAGE DES DONNÉES', 12, true);
+                addText('Nous NE vendons PAS vos données personnelles.', 10, true);
+                addText('Nous partageons vos informations uniquement dans les cas suivants :');
+                addText('Services tiers nécessaires au fonctionnement :', 10, true);
+                addText('• Firebase (Google) : Hébergement, authentification, base de données');
+                addText('• Services d\'hébergement vidéo : Stockage et diffusion du contenu');
+                addText('• Services d\'analyse : Amélioration de l\'application (données anonymisées)');
+                addText('Obligations légales :', 10, true);
+                addText('• Si requis par la loi ou pour protéger nos droits légaux');
+                y += 5;
+                
+                addText('6. SÉCURITÉ DES DONNÉES', 12, true);
+                addText('Nous mettons en œuvre des mesures de sécurité pour protéger vos informations :');
+                addText('• Connexions sécurisées (HTTPS/SSL)');
+                addText('• Chiffrement des données sensibles');
+                addText('• Accès restreint aux données personnelles');
+                addText('• Sauvegardes régulières');
+                addText('Cependant, aucune transmission sur Internet n\'est 100% sécurisée.');
+                y += 5;
+                
+                addText('7. CONSERVATION DES DONNÉES', 12, true);
+                addText('Nous conservons vos données :');
+                addText('• Pendant la durée d\'utilisation de votre compte');
+                addText('• 90 jours après suppression du compte (pour raisons techniques)');
+                addText('• Les données analytiques anonymisées peuvent être conservées indéfiniment');
+                y += 5;
+                
+                addText('8. VOS DROITS', 12, true);
+                addText('Vous avez le droit de :');
+                addText('• Accéder à vos données personnelles');
+                addText('• Corriger vos informations');
+                addText('Pour exercer ces droits, contactez-nous à : ayoubyoussef20048@gmail.com');
+                y += 5;
+                
+                addText('9. DONNÉES DES MINEURS', 12, true);
+                addText('Notre application n\'est pas destinée aux enfants de moins de 13 ans.');
+                addText('Si nous découvrons qu\'un enfant de moins de 13 ans nous a fourni des données personnelles, nous les supprimerons immédiatement.');
+                addText('Si vous êtes parent et découvrez que votre enfant nous a fourni des informations, contactez-nous.');
+                y += 5;
+                
+                addText('10. NOTIFICATIONS', 12, true);
+                addText('Nous envoyons des notifications pour :');
+                addText('• Rappels d\'entraînement programmés');
+                addText('• Encouragements et motivation');
+                addText('• Mises à jour importantes de l\'application');
+                addText('Vous pouvez désactiver les notifications dans les paramètres de votre appareil à tout moment.');
+                y += 5;
+                
+                addText('11. TECHNOLOGIES UTILISÉES', 12, true);
+                addText('Nous utilisons uniquement :');
+                addText('• Authentification utilisateur : Pour sécuriser votre compte');
+                addText('• Base de données : Pour stocker vos données d\'entraînement');
+                addText('Nous n\'utilisons pas de cookies ou de technologies de suivi dans l\'application.');
+                y += 5;
+                
+                addText('12. MODIFICATIONS DE CETTE POLITIQUE', 12, true);
+                addText('Nous pouvons mettre à jour cette politique de confidentialité.');
+                addText('Les modifications seront publiées sur cette page avec une nouvelle date de "Dernière mise à jour".');
+                addText('Nous vous informerons des changements importants via :');
+                addText('• Notification dans l\'application');
+                addText('• Email (si fourni)');
+                y += 5;
+                
+                addText('13. TRANSFERTS INTERNATIONAUX', 12, true);
+                addText('Vos données peuvent être transférées et stockées sur des serveurs situés :');
+                addText('• Dans l\'Union Européenne');
+                addText('• Aux États-Unis (via Firebase/Google Cloud)');
+                addText('Ces transferts respectent les réglementations en vigueur (RGPD, etc.).');
+                y += 5;
+                
+                addText('14. BASE LÉGALE DU TRAITEMENT (RGPD)', 12, true);
+                addText('Si vous êtes dans l\'UE, nous traitons vos données sur les bases suivantes :');
+                addText('• Consentement : Pour les notifications et publicités personnalisées');
+                addText('• Exécution du contrat : Pour fournir nos services');
+                addText('• Intérêt légitime : Pour améliorer l\'application et assurer la sécurité');
+                y += 5;
+                
+                addText('15. CONTACT', 12, true);
+                addText('Pour toute question concernant cette politique de confidentialité :');
+                addText('Email : ayoubyoussef20048@gmail.com');
+                addText('Nom de l\'application : FitCoatch');
+                addText('Développeur : Ayoub ZAMANI');
+                y += 5;
+                
+                addText('16. SERVICES TIERS - LIENS COMPLETS', 12, true);
+                addText('• Firebase : https://firebase.google.com/support/privacy');
+                addText('• Google Privacy Policy : https://policies.google.com/privacy');
+                addText('• Google AdMob : https://support.google.com/admob/answer/6128543');
+                addText('• Expo : https://expo.dev/privacy');
+                y += 10;
+                
+                addText('En utilisant notre application, vous acceptez cette politique de confidentialité.', 10, true);
+                addText('Cette politique est effective à partir du 9 novembre 2025.', 10, true);
+                
+                doc.save('Politique_Confidentialite_FitCoatch.pdf');
+                status.textContent = '✓ PDF téléchargé avec succès !';
+                setTimeout(() => {
+                    status.textContent = '';
+                }, 3000);
+            }, 100);
+        }
+    </script>
+</body>
+</html>
